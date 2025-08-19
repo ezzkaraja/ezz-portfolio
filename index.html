@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ezz al din Karaja | CV</title>
+  <style>
+    /* === Root Theme === */
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-dark: #0284c7;
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover { color: var(--accent-dark); }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1, h2, h3 { font-weight: 600; }
+
+    /* === Header === */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    nav a {
+      margin-left: 20px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    nav a:hover { color: var(--text); }
+
+    /* === Hero === */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover { background: var(--accent-dark); color: #fff; }
+
+    /* === Cards === */
+    .grid {
+      display: grid;
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 25px;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    /* === Sections === */
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+    h2.section-title {
+      font-size: 1.8rem;
+      margin-bottom: 35px;
+      text-align: center;
+      color: var(--accent);
+    }
+
+    ul { padding-left: 20px; margin-top: 10px; }
+    li { margin-bottom: 8px; }
+
+    /* === Footer === */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    /* === Responsive === */
+    @media(max-width:600px){
+      .hero h1 { font-size: 1.8rem; }
+    }
+    .avatar img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+header .row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* بدلاً من space-between */
+  gap: 16px;
+}
+nav {
+  margin-left: auto; /* يجعل الروابط تتحرك لليمين */
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="avatar">
+  <img src="IMG_2935.JPEG" alt="Ezz Al-Din Waleed Karaja" />
+</div>
+    
+    <nav>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Backend Developer & Tech Leader</h1>
+    <p>
+      Founder & CEO of <strong>Coding Geeks</strong>, with 2+ years of experience in web development, 
+      mobile apps, UI/UX design, and digital solutions. Skilled in managing technical teams and delivering 
+      high-quality software products.
+    </p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Quick Info</h3>
+        <p><strong>Email:</strong> karaja70e@gmail.com</p>
+        <p><strong>WhatsApp:</strong><a href="https://wa.me/972595848030">+972595848030</a></p>
+        <p><strong>Location:</strong> Deir al-Balah, Palestine</p>
+        <p><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/ezzalden-karaja-276996241/">LinkedIn</a></p>
+      </div>
+      <div class="card">
+        <h3>Highlights</h3>
+        <ul>
+          <li>2+ years in backend development & project management</li>
+          <li>Founder of Coding Geeks</li>
+          <li>Led multiple teams delivering enterprise solutions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2 class="section-title">Experience</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Founder & CEO – Coding Geeks</h3>
+        <p><em>2017 – Present</em></p>
+        <ul>
+          <li>Lead development of innovative websites and mobile apps.</li>
+          <li>Managed technical teams and delivered projects on time.</li>
+          <li>Provided full-stack solutions for businesses and individuals.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Team Lead – Takatuf</h3>
+        <p><em>2015 – 2017</em></p>
+        <ul>
+          <li>Supervised backend development and database design.</li>
+          <li>Improved team workflows and optimized system performance.</li>
+          <li>Delivered scalable web solutions for clients.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Custom CMS</h3>
+        <p>Built a full CMS with Laravel including content workflows and user roles.</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce API</h3>
+        <p>Developed REST APIs powering online stores with payment integration.</p>
+      </div>
+      <div class="card">
+        <h3>UI/UX Responsive Designs</h3>
+        <p>Designed mobile-first interfaces with modern design principles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Backend</h3>
+        <p>PHP, Laravel, Node.js</p>
+      </div>
+      <div class="card">
+        <h3>Databases</h3>
+        <p>MySQL, PostgreSQL, MongoDB</p>
+      </div>
+      <div class="card">
+        <h3>Frontend</h3>
+        <p>HTML, CSS, JavaScript, React</p>
+      </div>
+      <div class="card">
+        <h3>Tools</h3>
+        <p>Git, Docker, CI/CD</p>
+      </div>
+      <div class="card">
+        <h3>Soft Skills</h3>
+        <p>Leadership, Team Management, Agile</p>
+      </div>
+      <div class="card">
+        <h3>Certifications</h3>
+        <p>Advanced Laravel, Flutter Mobile Dev</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+      <p><strong>Email:</strong> <a href="mailto:karaja70e@gmail.com">karaja70e@gmail.com</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/972595848030">+972595848030</a></p>
+      WhatsApp: https://wa.me/972595848030
+      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ezzalden-karaja-276996241/">LinkedIn</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © <span id="year"></span> ezz al din Karaja – All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
